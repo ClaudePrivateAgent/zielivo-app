@@ -9,3 +9,5 @@ Fertige Android-Version von Zielivo. Hier liegt nur die App, kein Quellcode.
 **Echtheit:** Jede Version ist mit demselben Schlüssel signiert. SHA-256 des Zertifikats:
 
 `9b52a7809483d3e56b14536890516d0eb8e8b3d74b06d639aef37eee1ed8d659`
+
+**Anleitung:** [Bebilderte Einführung](docs/Zielivo-Einfuehrung.pdf)
